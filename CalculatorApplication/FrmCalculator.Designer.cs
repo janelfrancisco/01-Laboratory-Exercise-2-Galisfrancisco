@@ -68,9 +68,15 @@
             // 
             // comboBox1
             // 
+            this.comboBox1.AllowDrop = true;
             this.comboBox1.BackColor = System.Drawing.Color.WhiteSmoke;
             this.comboBox1.Font = new System.Drawing.Font("Ebrima", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.comboBox1.FormattingEnabled = true;
+            this.comboBox1.Items.AddRange(new object[] {
+            "+",
+            "-",
+            "*",
+            "/"});
             this.comboBox1.Location = new System.Drawing.Point(320, 150);
             this.comboBox1.Name = "comboBox1";
             this.comboBox1.Size = new System.Drawing.Size(56, 33);
@@ -116,7 +122,7 @@
             this.btn_Calculate.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btn_Calculate.Font = new System.Drawing.Font("Ebrima", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_Calculate.ForeColor = System.Drawing.Color.MidnightBlue;
-            this.btn_Calculate.Location = new System.Drawing.Point(288, 275);
+            this.btn_Calculate.Location = new System.Drawing.Point(286, 287);
             this.btn_Calculate.Name = "btn_Calculate";
             this.btn_Calculate.Size = new System.Drawing.Size(122, 40);
             this.btn_Calculate.TabIndex = 6;
@@ -129,7 +135,7 @@
             this.label4.BackColor = System.Drawing.Color.Transparent;
             this.label4.Font = new System.Drawing.Font("Ebrima", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(211, 229);
+            this.label4.Location = new System.Drawing.Point(211, 231);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(57, 17);
             this.label4.TabIndex = 7;
@@ -141,7 +147,7 @@
             this.lbl_Answer.BackColor = System.Drawing.Color.Transparent;
             this.lbl_Answer.Font = new System.Drawing.Font("Ebrima", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_Answer.ForeColor = System.Drawing.Color.White;
-            this.lbl_Answer.Location = new System.Drawing.Point(286, 228);
+            this.lbl_Answer.Location = new System.Drawing.Point(286, 230);
             this.lbl_Answer.Name = "lbl_Answer";
             this.lbl_Answer.Size = new System.Drawing.Size(0, 17);
             this.lbl_Answer.TabIndex = 8;
@@ -152,7 +158,7 @@
             this.label5.BackColor = System.Drawing.Color.Transparent;
             this.label5.Font = new System.Drawing.Font("Ebrima", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.Color.Snow;
-            this.label5.Location = new System.Drawing.Point(292, 228);
+            this.label5.Location = new System.Drawing.Point(316, 231);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(117, 20);
             this.label5.TabIndex = 9;
@@ -163,7 +169,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::CalculatorApplication.Properties.Resources.blue;
-            this.ClientSize = new System.Drawing.Size(710, 350);
+            this.ClientSize = new System.Drawing.Size(710, 369);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.lbl_Answer);
             this.Controls.Add(this.label4);

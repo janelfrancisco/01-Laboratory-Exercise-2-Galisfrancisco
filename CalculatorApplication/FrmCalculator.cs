@@ -12,6 +12,25 @@ namespace CalculatorApplication
 {
     public partial class FrmCalculator : Form
     {
+
+
+        // class CalculatorClass created
+        public delegate T Formula<T>(T arg1, T arg2);
+
+
+
+
+        public class CalculatorClass
+        {
+            //declare the generic delegate's variable
+            public Formula<double> formula;
+
+        }
+
+
+        
+
+
         public FrmCalculator()
         {
             InitializeComponent();
